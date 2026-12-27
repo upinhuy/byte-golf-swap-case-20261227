@@ -1,0 +1,1 @@
+const fs=require('fs'),n=fs.readdirSync(process.env.MAKEFUN_INPUT_DIR||'/input')[0],b=fs.readFileSync((process.env.MAKEFUN_INPUT_DIR||'/input')+'/'+n),d=b.map(c=>c^32*((c|32)-97>>>0<26));fs.writeFileSync((process.env.MAKEFUN_OUTPUT_DIR||'/output')+'/'+n.slice(0,-2)+'out',d)
